@@ -45,6 +45,7 @@ body {
 @media (max-width: 768px) {
   body {
     padding: 0;
+    overflow-x: hidden;
   }
 
   .desktop-only {
@@ -56,7 +57,8 @@ body {
   }
 
   .mobile-frame {
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    max-width: 100%;
+    height: 100dvh;
   }
 }
