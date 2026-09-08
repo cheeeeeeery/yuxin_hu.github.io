@@ -33,32 +33,12 @@ body {
   transform-origin: top left;
 }
 
-.mobile-frame {
-  display: block;
-  border: 0;
-}
-
-.mobile-only {
-  display: none;
-}
-
 @media (max-width: 768px) {
   body {
     padding: 0;
-    display: block;
-    overflow: auto;
   }
 
   .desktop-only {
     display: none;
-  }
-
-  .mobile-only {
-    display: block;
-  }
-
-  .mobile-frame {
-    width: 100vw;
-    height: 100vh;
   }
 }
