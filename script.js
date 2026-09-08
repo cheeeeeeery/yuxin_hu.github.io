@@ -2,12 +2,6 @@
 // Tweak these to change how zoomed-in the sheet looks on wide/desktop screens.
 const BASE_W = 1400;
 const BASE_H = 955;
-const MOBILE_SHEET_URL =
-  "https://docs.google.com/spreadsheets/d/1FjGRgTi7aD8pPI6YZsWL3CDEG2uHbpUAGnZ3dLLzGDo/edit?usp=sharing&gid=758185205#gid=758185205";
-
-if (window.matchMedia("(max-width: 768px)").matches) {
-  window.location.replace(MOBILE_SHEET_URL);
-}
 
 const wrap = document.querySelector(".sheet-wrap");
 const frame = document.querySelector(".sheet-frame");
